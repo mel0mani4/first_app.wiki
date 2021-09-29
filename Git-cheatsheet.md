@@ -82,7 +82,7 @@ fix/responsive-alignment
 
 ## 0. Motto
 
-BEFORE you attempt ANYTHING risky (like a git command you're not used to), PLEASE don't hesitate to create a `your-branch-name_COPY` branch of your current branch!!
+BEFORE you attempt ANYTHING risky (like a git command you're not used to), PLEASE don't hesitate to create a `your-branch-name_COPY` branch of your current branch!! (You can add a timestamp in your naming as well, if you have multiple copy branches.)
 
 Thereby, if something tricky happens, your work will never be lost.
 
