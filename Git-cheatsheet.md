@@ -8,7 +8,7 @@ Il peut à la fois se révéler pertinent pour des développeurs pas encore trè
 ```
 [user]
   name = mel0mani4
-  email = luna@agence-sumo.com
+  email = luna.ozanne@gmail.com
 [push]
   default = simple
 [pull]
